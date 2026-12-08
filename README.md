@@ -1,6 +1,6 @@
 # Compresor de video
 
-![Compresor de video](docs/portada-video-digital.webp)
+![Compresor de video](docs/portada-compresion-antes-despues.webp)
 
 Hice esta app para comprimir videos en mi computadora. Abre en el navegador y usa FFmpeg para procesar los archivos sin subirlos a internet.
 
